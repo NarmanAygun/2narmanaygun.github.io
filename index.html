@@ -1,0 +1,446 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SIEM & IDS - Cyber Security</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f4f6f9;
+color:#333;
+line-height:1.6;
+}
+
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(13,27,42,.85),rgba(13,27,42,.85)),
+url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1920');
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+}
+
+.hero-content{
+max-width:900px;
+padding:20px;
+}
+
+.hero h1{
+font-size:72px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:24px;
+margin-bottom:30px;
+}
+
+.btn{
+background:#00b4d8;
+padding:15px 35px;
+border-radius:8px;
+text-decoration:none;
+color:white;
+font-weight:bold;
+}
+
+nav{
+background:#1b263b;
+padding:15px;
+text-align:center;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:0 15px;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#00b4d8;
+}
+
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+padding:40px 0;
+}
+
+section{
+background:white;
+margin-bottom:25px;
+padding:25px;
+border-radius:12px;
+box-shadow:0 2px 12px rgba(0,0,0,.08);
+}
+
+h2{
+color:#0d1b2a;
+margin-bottom:15px;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:220px;
+object-fit:cover;
+border-radius:12px;
+}
+
+.diagram{
+background:#eef2f7;
+padding:20px;
+text-align:center;
+border-radius:10px;
+font-weight:bold;
+margin-top:15px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:#fff;
+padding:20px;
+border-radius:10px;
+text-align:center;
+box-shadow:0 2px 10px rgba(0,0,0,.1);
+}
+
+.card img{
+width:100%;
+height:180px;
+object-fit:cover;
+border-radius:10px;
+margin-bottom:10px;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+}
+
+table th,
+table td{
+border:1px solid #ddd;
+padding:12px;
+text-align:center;
+}
+
+table th{
+background:#1b263b;
+color:white;
+}
+
+iframe{
+width:100%;
+height:600px;
+border:none;
+border-radius:12px;
+}
+
+footer{
+background:#0d1b2a;
+color:white;
+text-align:center;
+padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+<div class="hero-content">
+<h1>SIEM & IDS</h1>
+<p>
+Современные технологии мониторинга безопасности,
+обнаружения вторжений и защиты корпоративной инфраструктуры.
+</p>
+<a href="#siem" class="btn">Начать изучение</a>
+</div>
+</section>
+
+<nav>
+<a href="#siem">SIEM</a>
+<a href="#ids">IDS</a>
+<a href="#gallery">Галерея</a>
+<a href="#tech">Технологии</a>
+<a href="#presentation">Презентация</a>
+</nav>
+
+<div class="container">
+
+<section id="siem">
+<h2>Что такое SIEM?</h2>
+<p>
+SIEM (Security Information and Event Management) —
+система управления событиями и информацией безопасности.
+Она собирает данные из различных источников, анализирует их,
+выявляет угрозы и помогает специалистам оперативно реагировать на инциденты.
+</p>
+
+<ul>
+<li>Сбор логов безопасности</li>
+<li>Мониторинг в реальном времени</li>
+<li>Корреляция событий</li>
+<li>Выявление аномалий</li>
+<li>Создание отчетов</li>
+<li>Расследование инцидентов</li>
+</ul>
+</section>
+
+<section id="ids">
+<h2>Что такое IDS?</h2>
+
+<p>
+IDS (Intrusion Detection System) —
+система обнаружения вторжений, предназначенная для выявления
+подозрительной активности в сети и на конечных устройствах.
+</p>
+
+<ul>
+<li>NIDS — анализ сетевого трафика</li>
+<li>HIDS — контроль устройств</li>
+<li>PIDS — контроль веб-протоколов</li>
+<li>APIDS — контроль прикладных протоколов</li>
+<li>Hybrid IDS — комбинированная защита</li>
+</ul>
+
+<div class="diagram">
+Сетевой трафик → IDS → Обнаружение угроз →
+SIEM → Анализ событий → Оповещение специалистов
+</div>
+
+</section>
+
+<section id="gallery">
+<h2>Кибербезопасность</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1200">
+
+<img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?w=1200">
+
+<img src="https://images.unsplash.com/photo-1510511459019-5dda7724fd87?w=1200">
+
+<img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=1200">
+
+</div>
+</section>
+
+<section>
+<h2>Сравнение SIEM и IDS</h2>
+
+<table>
+
+<tr>
+<th>SIEM</th>
+<th>IDS</th>
+</tr>
+
+<tr>
+<td>Сбор логов</td>
+<td>Обнаружение атак</td>
+</tr>
+
+<tr>
+<td>Корреляция событий</td>
+<td>Мониторинг сети</td>
+</tr>
+
+<tr>
+<td>Аналитика безопасности</td>
+<td>Выявление угроз</td>
+</tr>
+
+<tr>
+<td>Отчетность</td>
+<td>Оповещение администратора</td>
+</tr>
+
+</table>
+</section>
+
+<section id="tech">
+<h2>Популярные решения</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800">
+<h3>Splunk</h3>
+<p>Лидер среди современных SIEM-систем.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800">
+<h3>IBM QRadar</h3>
+<p>Корпоративное решение для анализа событий безопасности.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=800">
+<h3>Suricata</h3>
+<p>Высокопроизводительная IDS/IPS-платформа.</p>
+</div>
+
+</div>
+</section>
+
+<section id="presentation">
+<h2>Презентация SIEM и IDS</h2>
+
+
+
+</section>
+
+</div>
+
+<section id="presentation">
+    <h2>Презентация SIEM и IDS</h2>
+
+    <div class="slide">
+        <h3>Слайд 1. Введение</h3>
+        <p>
+            SIEM (Security Information and Event Management) и IDS
+            (Intrusion Detection System) являются важными инструментами
+            современной кибербезопасности.
+        </p>
+    </div>
+
+    <div class="slide">
+        <h3>Слайд 2. Что такое SIEM?</h3>
+        <p>
+            SIEM — система управления событиями и информацией безопасности,
+            предназначенная для сбора, хранения и анализа данных из различных
+            источников инфраструктуры.
+        </p>
+    </div>
+
+    <div class="slide">
+        <h3>Слайд 3. Функции SIEM</h3>
+        <ul>
+            <li>Сбор логов</li>
+            <li>Корреляция событий</li>
+            <li>Мониторинг в реальном времени</li>
+            <li>Выявление угроз</li>
+            <li>Отчетность</li>
+        </ul>
+    </div>
+
+    <div class="slide">
+        <h3>Слайд 4. Источники данных SIEM</h3>
+        <ul>
+            <li>Антивирусы</li>
+            <li>Межсетевые экраны</li>
+            <li>IDS/IPS</li>
+            <li>DLP-системы</li>
+            <li>Серверы и рабочие станции</li>
+        </ul>
+    </div>
+
+    <div class="slide">
+        <h3>Слайд 5. Что такое IDS?</h3>
+        <p>
+            IDS — система обнаружения вторжений,
+            выявляющая подозрительную активность в сети
+            и на отдельных устройствах.
+        </p>
+    </div>
+
+    <div class="slide">
+        <h3>Слайд 6. Типы IDS</h3>
+        <ul>
+            <li>NIDS — сетевые IDS</li>
+            <li>HIDS — хостовые IDS</li>
+            <li>PIDS — протокольные IDS</li>
+            <li>APIDS — прикладные IDS</li>
+            <li>Hybrid IDS</li>
+        </ul>
+    </div>
+
+    <div class="slide">
+        <h3>Слайд 7. Методы обнаружения</h3>
+        <ul>
+            <li>Сигнатурный анализ</li>
+            <li>Анализ аномалий</li>
+        </ul>
+    </div>
+
+    <div class="slide">
+        <h3>Слайд 8. Взаимодействие SIEM и IDS</h3>
+        <p>
+            IDS → Обнаружение угроз → SIEM →
+            Анализ → Корреляция → Оповещение
+        </p>
+    </div>
+
+    <div class="slide">
+        <h3>Слайд 9. Популярные решения</h3>
+        <ul>
+            <li>Splunk</li>
+            <li>IBM QRadar</li>
+            <li>Microsoft Sentinel</li>
+            <li>Suricata</li>
+            <li>Snort</li>
+        </ul>
+    </div>
+
+    <div class="slide">
+        <h3>Слайд 10. Заключение</h3>
+        <p>
+            Совместное использование SIEM и IDS позволяет
+            своевременно обнаруживать угрозы, расследовать инциденты
+            и повышать уровень защиты организации.
+        </p>
+    </div>
+</section>
+<style>
+.slide{
+    background:#ffffff;
+    border-left:5px solid #00b4d8;
+    margin:20px 0;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,.1);
+}
+</style>
+
+<footer>
+<p>© 2026 Cyber Security Project | SIEM & IDS</p>
+</footer>
+
+</body>
+</html>
+
